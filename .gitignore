@@ -1,0 +1,25 @@
+# macOS system files
+.DS_Store
+
+# Original external datasets
+01_Raw/
+
+# Python virtual environments
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Temporary Excel files
+~$*
+
+# Credentials
+.env
+
+# VS Code local settings
+.vscode/
