@@ -191,12 +191,13 @@ and generated research data.
 
 ## Licensing
 
-- External datasets: CC BY 4.0, with original attribution.
-- Generated research data and figures: CC BY 4.0.
-- Original Python source code: MIT License.
+- **External datasets:** CC BY 4.0, with attribution to PSI/CLIC and Ember.
+- **Processed datasets, calculated results and figures:** [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+- **Python source code:** [MIT License](LICENSE).
 
-Third-party materials remain subject to their respective
-licensing conditions.
+Detailed source attribution and original dataset licensing information are provided in [the raw data README](01_Data/Raw/README.md).
+
+Third-party materials remain subject to their respective licensing conditions.
 
 ## Project Status
 
