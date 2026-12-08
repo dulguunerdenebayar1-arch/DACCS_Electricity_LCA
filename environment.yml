@@ -1,0 +1,11 @@
+name: daccs-lca
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.12
+  - pandas
+  - matplotlib
+  - openpyxl
+  - numpy
+prefix: /Applications/anaconda3/envs/daccs-lca
