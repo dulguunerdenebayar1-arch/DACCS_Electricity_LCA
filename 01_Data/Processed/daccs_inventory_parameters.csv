@@ -1,0 +1,3 @@
+parameter,value,unit,source,source_cell
+electricity_consumption,700.0,kWh/t CO2,CLIC,B23
+heat_consumption,11900.0,MJ/t CO2,CLIC,B24
