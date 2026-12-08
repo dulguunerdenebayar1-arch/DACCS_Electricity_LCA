@@ -1,0 +1,18 @@
+dataset,variable,description,unit,data_type
+ember_electricity_2024.csv,country,Country name,Not applicable,String
+ember_electricity_2024.csv,country_code,ISO 3166-1 alpha-3 country code,Not applicable,String
+ember_electricity_2024.csv,year,Reference year,Year,Integer
+ember_electricity_2024.csv,generation_twh,Annual national electricity generation,TWh,Float
+ember_electricity_2024.csv,emissions_mtco2e,Annual electricity generation GHG emissions,Mt CO2-eq,Float
+ember_electricity_2024.csv,emission_factor_gco2e_kwh,National electricity generation emission intensity,g CO2-eq/kWh,Float
+daccs_inventory_parameters.csv,parameter,Name of extracted inventory parameter,Not applicable,String
+daccs_inventory_parameters.csv,value,Converted energy consumption value,See unit column,Float
+daccs_inventory_parameters.csv,unit,Measurement unit,Not applicable,String
+daccs_inventory_parameters.csv,source,Original data source,Not applicable,String
+daccs_inventory_parameters.csv,source_cell,Original Excel cell reference,Not applicable,String
+daccs_ghg_results_2024.csv,country,Country name,Not applicable,String
+daccs_ghg_results_2024.csv,country_code,ISO 3166-1 alpha-3 country code,Not applicable,String
+daccs_ghg_results_2024.csv,year,Reference year,Year,Integer
+daccs_ghg_results_2024.csv,emission_factor_gco2e_kwh,National electricity generation emission intensity,g CO2-eq/kWh,Float
+daccs_ghg_results_2024.csv,electricity_consumption_kwh_tco2,Specific operational electricity consumption,kWh/t CO2,Float
+daccs_ghg_results_2024.csv,ghg_electricity_kgco2e_tco2,Calculated electricity-related GHG emissions,kg CO2-eq/t CO2,Float
