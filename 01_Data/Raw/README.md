@@ -4,11 +4,18 @@
 
 - **Provider:** Paul Scherrer Institute (PSI)
 - **Database:** Curated Life Cycle Inventory Collection (CLIC)
-- **Dataset:** Sorbent-based DACCS, 100 kt CO₂, waste heat and grid electricity
+- **Dataset:** Carbon dioxide, captured and stored, with a sorbent-based direct air capture system, 100ktCO2, with waste heat, and grid electricity
+- **Version:** 1.0.0
 - **Original filename:** inventory.xlsx
 - **Source:** https://clic.psi.ch/
-- **License:** Pending verification
-- **Availability:** The original dataset is retained locally and excluded from this repository pending verification of redistribution rights.
+- **License:** Creative Commons Attribution 4.0 International (CC BY 4.0)
+- **License URL:** https://creativecommons.org/licenses/by/4.0/
+- **License verification date:** 2026-12-08
+- **Modification:** None. The original downloaded inventory is preserved without modification.
+- **Purpose:** Extraction of the specific electricity consumption of a representative sorbent-based DACCS system.
+- **Background database:** ecoinvent 3.12 (cut-off system model).
+
+The CLIC inventory is reused and redistributed under CC BY 4.0 with appropriate attribution. Referenced third-party background databases remain subject to their respective licensing conditions.
 
 ## DS002 – Ember Yearly Electricity Data
 

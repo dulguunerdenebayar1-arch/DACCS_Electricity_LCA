@@ -1,10 +1,6 @@
 # macOS system files
 .DS_Store
 
-# External data with unverified redistribution rights
-01_Data/Raw/CLIC/
-**/inventory.xlsx
-
 # Python virtual environments
 .venv/
 venv/
