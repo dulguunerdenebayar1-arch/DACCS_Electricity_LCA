@@ -1,0 +1,6 @@
+country,country_code,year,emission_factor_gco2e_kwh,electricity_consumption_kwh_tco2,ghg_electricity_kgco2e_tco2
+Austria,AUT,2024,103.457,700.0,72.4199
+France,FRA,2024,40.337,700.0,28.2359
+Germany,DEU,2024,339.873,700.0,237.9111
+Poland,POL,2024,608.464,700.0,425.92480000000006
+Sweden,SWE,2024,34.894,700.0,24.4258
